@@ -13,6 +13,10 @@ waves/
   index.html          Waves support page      /waves/
   terms/index.html    Waves Terms of Service  /waves/terms/
   privacy/index.html  Waves Privacy Policy    /waves/privacy/
+dusk/
+  index.html          Dusk support page       /dusk/
+  terms/index.html    Dusk Terms of Service   /dusk/terms/
+  privacy/index.html  Dusk Privacy Policy     /dusk/privacy/
 ```
 
 Each page lives in its own folder as `index.html`, so links are short (`/waves/terms/`).
@@ -30,3 +34,4 @@ Each page lives in its own folder as `index.html`, so links are short (`/waves/t
 | App | Support URL | Privacy Policy URL | Terms (EULA) |
 | --- | --- | --- | --- |
 | Waves | https://aryanjain200425.github.io/waves/ | https://aryanjain200425.github.io/waves/privacy/ | https://aryanjain200425.github.io/waves/terms/ |
+| Dusk | https://aryanjain200425.github.io/dusk/ | https://aryanjain200425.github.io/dusk/privacy/ | https://aryanjain200425.github.io/dusk/terms/ |

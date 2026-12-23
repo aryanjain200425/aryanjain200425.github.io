@@ -27,6 +27,20 @@
   --accent-2: #a070ff;
 }
 
+/* Dusk: lilac and peach, like the app */
+.app-dusk {
+  --accent: #6240bc;
+  --accent-2: #ffc39b;
+  --accent-soft: rgba(104, 69, 196, 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  .app-dusk {
+    --accent: #b79cf7;
+    --accent-soft: rgba(183, 156, 247, 0.12);
+  }
+}
+
 * {
   box-sizing: border-box;
 }
